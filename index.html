@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jeu de labyrinthe</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <div id="timer">Time: 30</div>
+    <button id="start-btn" onclick="startGame()">Start Game</button>
+
+
+
+    <div id="maze"></div>
+
+    <div id="controls">
+        <button class="control-btn" id="up" onclick="movePlayer('up')">⬆</button>
+        <button class="control-btn" id="left" onclick="movePlayer('left')">⬅</button>
+        <button class="control-btn" id="right" onclick="movePlayer('right')">➡</button>
+        <button class="control-btn" id="down" onclick="movePlayer('down')">⬇</button>
+    </div>
+
+  
+    <div id="message">
+        <h2 id="message-text"></h2>
+        <button id="restart-btn" onclick="initGame()">Try Again</button>
+    </div>
+    <div id="credit">Realised by Ihsen Ben Ghezaiel</div>
+
+    <script src="index.js"></script>
+</body>
+</html>
